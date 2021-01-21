@@ -10,7 +10,7 @@
 3. **조건문 / 반복문** <br>
   _1_ . [조건문](https://github.com/ljeun39/studyPython1/wiki/3-1.-%EC%A1%B0%EA%B1%B4%EB%AC%B8) <br>
   _2_ . [반복문](https://github.com/ljeun39/studyPython1/wiki/3-2.-%EB%B0%98%EB%B3%B5%EB%AC%B8)<br>
-4. 함수와 람다 표현식<br>
+4. **함수와 람다 표현식**<br>
   _1_ . [함수](https://github.com/ljeun39/studyPython1/wiki/4-1.-%ED%95%A8%EC%88%98)<br>
   _2_ . [람다 표현식](https://github.com/ljeun39/studyPython1/wiki/4-2.-%EB%9E%8C%EB%8B%A4-%ED%91%9C%ED%98%84%EC%8B%9D)<br>
 5. **자주 사용되는 표준 라이브러리** <br>
