@@ -13,5 +13,5 @@
 4. **함수와 람다 표현식**<br>
   _1_ . [함수](https://github.com/ljeun39/studyPython1/wiki/4-1.-%ED%95%A8%EC%88%98)<br>
   _2_ . [람다 표현식](https://github.com/ljeun39/studyPython1/wiki/4-2.-%EB%9E%8C%EB%8B%A4-%ED%91%9C%ED%98%84%EC%8B%9D)<br>
-5. **자주 사용되는 표준 라이브러리** <br>
+5. [**자주 사용되는 표준 라이브러리**](https://github.com/ljeun39/studyPython1/wiki/5.-%EC%8B%A4%EC%A0%84%EC%97%90%EC%84%9C-%EC%9C%A0%EC%9A%A9%ED%95%9C-%ED%91%9C%EC%A4%80-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC) <br>
 6. **그리디 알고리즘**
